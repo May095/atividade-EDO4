@@ -1,0 +1,7 @@
+CREATE TABLE receitas (
+    id SERIAL PRIMARY KEY,
+    titulo VARCHAR(255) NOT NULL,
+    descricao TEXT,
+    ingredientes TEXT,
+    usuario_id VARCHAR(50) NOT NULL
+);
